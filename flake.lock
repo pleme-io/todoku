@@ -2442,11 +2442,11 @@
         "tatara-lisp": "tatara-lisp"
       },
       "locked": {
-        "lastModified": 1796293923,
-        "narHash": "sha256-9WJUOiNe/o6AgQ1tPwi3B/uCrmaNUWGaCRH2TuDjrMQ=",
+        "lastModified": 1796295891,
+        "narHash": "sha256-vlrnzMlGpgS99kkVtErypIpR+JoVZSmagCVxDK2rWg8=",
         "owner": "pleme-io",
         "repo": "substrate",
-        "rev": "2c14471bb6e3ffe2029483585e426374fc615ba9",
+        "rev": "5e653070f58df88ee468d1a6b10745666229c2e1",
         "type": "github"
       },
       "original": {
